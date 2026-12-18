@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 4. Scroll Reveal Interactivity
   // --------------------------------------------------------------------------
   const revealTargets = document.querySelectorAll(
-    '.feature-item, .about-image-wrap, .about-content, .service-card, .step-item, .why-item, .blog-card, .contact-info, .contact-form-card, .contact-map-card, .story-image, .story-content, .value-item, .mission-card, .cp-details li, .findus-content'
+    '.feature-item, .about-image-wrap, .about-content, .service-card, .step-item, .why-item, .review-card, .blog-card, .contact-info, .contact-form-card, .contact-map-card, .story-image, .story-content, .value-item, .mission-card, .cp-details li, .findus-content'
   );
 
   revealTargets.forEach((el, index) => {

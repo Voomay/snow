@@ -3598,3 +3598,105 @@ a.top-item:hover {
     scroll-snap-align: start;
   }
 }
+
+
+/* ==========================================================================
+   25. Uniform Larger Icons & Bubble-Coloured Review Avatars
+   ========================================================================== */
+.feature-icon,
+.pillar-icon,
+.why-icon,
+.value-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.feature-icon svg,
+.pillar-icon svg,
+.why-icon svg,
+.value-icon svg {
+  width: 38px;
+  height: 38px;
+}
+
+.service-badge {
+  width: 52px;
+  height: 52px;
+  bottom: -26px;
+}
+
+.service-badge svg {
+  width: 26px;
+  height: 26px;
+}
+
+.service-body {
+  padding-top: 38px;
+}
+
+.step-icon-box {
+  width: 66px;
+  height: 66px;
+}
+
+.step-icon-box svg {
+  width: 34px;
+  height: 34px;
+}
+
+.review-avatar,
+.review-author .review-avatar {
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.review-avatar-pink {
+  background-color: #e91e4f;
+}
+
+.review-avatar-purple {
+  background-color: #933f96;
+}
+
+.review-avatar-sky {
+  background-color: #0ea5e9;
+}
+
+@media (max-width: 768px) {
+  .feature-icon,
+  .pillar-icon,
+  .why-icon,
+  .value-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .feature-icon svg,
+  .pillar-icon svg,
+  .why-icon svg,
+  .value-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+
+/* ==========================================================================
+   26. Dynamic Smooth Hero Rotating Word
+   ========================================================================== */
+.hero-rotator {
+  display: inline-block;
+  color: var(--teal-primary);
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
+  will-change: opacity, transform;
+}
+
+.hero-rotator.is-exiting {
+  opacity: 0;
+  transform: translateY(-12px);
+}
+
+.hero-rotator.is-entering {
+  opacity: 0;
+  transform: translateY(12px);
+}

@@ -136,7 +136,7 @@
       <div class="hero-text">
         <h1 class="hero-title">
           More than just<br />
-          <span class="text-teal">laundry.</span>
+          <span class="hero-rotator" id="heroRotator">laundry.</span>
         </h1>
         <p class="hero-subtitle">
           Snow White Laundry Services is your trusted laundry partner in Diep River — delivering clean clothes, personal care, and community connection.
@@ -173,9 +173,21 @@
     <!-- Sweeping Cyan & White Wave Shape -->
     <div class="hero-wave-wrap" aria-hidden="true">
       <svg class="hero-wave" viewBox="0 0 1440 130" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="bubbleWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#95d643" />
+            <stop offset="16%" stop-color="#fde81c" />
+            <stop offset="32%" stop-color="#ffc222" />
+            <stop offset="48%" stop-color="#ee3224" />
+            <stop offset="62%" stop-color="#e91e4f" />
+            <stop offset="76%" stop-color="#933f96" />
+            <stop offset="89%" stop-color="#0ea5e9" />
+            <stop offset="100%" stop-color="#4cc9d3" />
+          </linearGradient>
+        </defs>
         <path
           d="M0,55 C260,-10 530,108 920,66 C1185,38 1345,10 1440,18 L1440,130 L0,130 Z"
-          fill="#2ec4c9"
+          fill="url(#bubbleWaveGrad)"
         />
         <path
           d="M0,80 C285,20 565,122 955,80 C1210,52 1355,34 1440,40 L1440,130 L0,130 Z"
@@ -267,11 +279,8 @@
             <div class="pillar-item">
               <div class="pillar-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M11 17l-1.5 1.5a2.12 2.12 0 0 1-3-3L9 13"/>
-                  <path d="M15 7l2.5 2.5a2.12 2.12 0 0 1 0 3l-4.5 4.5a2.12 2.12 0 0 1-3 0L8 15"/>
-                  <path d="M3 10l4.5-4.5a2.12 2.12 0 0 1 3 0L12 7l1.5-1.5a2.12 2.12 0 0 1 3 0L21 10"/>
-                  <path d="M21 10l-3 3"/>
-                  <path d="M3 10l3 3"/>
+                  <path d="M12 2.5L4.5 5.8v5.7c0 5 3.2 9.4 7.5 10.8 4.3-1.4 7.5-5.8 7.5-10.8V5.8L12 2.5z"/>
+                  <polyline points="8.8 12.2 11 14.4 15.6 9.8"/>
                 </svg>
               </div>
               <div class="pillar-label">Trusted<br />Service</div>
@@ -600,7 +609,7 @@
           <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
           <p class="review-text">"You guys did an excellent job on my school blazer. It was so clean and smelled great…and you got the creases out of it. Not only that but the staff is extremely friendly. Will definitely be coming back!"</p>
           <div class="review-author">
-            <span class="review-avatar">M</span>
+            <span class="review-avatar review-avatar-pink">M</span>
             <div>
               <strong>Marlene B</strong>
               <span>Google Review</span>
@@ -612,7 +621,7 @@
           <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
           <p class="review-text">"SO happy I came across this laundry! Brilliant and efficient service, lovely owner and team, excellent communication and well priced too! Will definitely recommend Snow White laundry to all."</p>
           <div class="review-author">
-            <span class="review-avatar">W</span>
+            <span class="review-avatar review-avatar-purple">W</span>
             <div>
               <strong>WxD Team</strong>
               <span>Google Review</span>
@@ -624,7 +633,7 @@
           <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
           <p class="review-text">"Clothes always come neatly folded in a bag and organised into tops, pants, socks etc. I have been coming here for 3 months and would definitely recommend trying if you're in the area."</p>
           <div class="review-author">
-            <span class="review-avatar">A</span>
+            <span class="review-avatar review-avatar-sky">A</span>
             <div>
               <strong>Aaron S</strong>
               <span>Google Review</span>

@@ -62,8 +62,33 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --------------------------------------------------------------------------
-  // 3. Hero Carousel Dots
+  // 3. Hero Carousel Dots & Dynamic Rotating Last Word
   // --------------------------------------------------------------------------
+  const heroRotator = document.getElementById('heroRotator');
+  if (heroRotator) {
+    const rotatingWords = [
+      { word: 'laundry.', color: '#148f94' },
+      { word: 'freshness.', color: '#0ea5e9' },
+      { word: 'care.', color: '#e91e4f' },
+      { word: 'convenience.', color: '#933f96' },
+      { word: 'confidence.', color: '#148f94' }
+    ];
+    let wordIdx = 0;
+
+    setInterval(() => {
+      heroRotator.classList.add('is-exiting');
+      setTimeout(() => {
+        wordIdx = (wordIdx + 1) % rotatingWords.length;
+        heroRotator.textContent = rotatingWords[wordIdx].word;
+        heroRotator.style.color = rotatingWords[wordIdx].color;
+        heroRotator.classList.remove('is-exiting');
+        heroRotator.classList.add('is-entering');
+        void heroRotator.offsetWidth;
+        heroRotator.classList.remove('is-entering');
+      }, 320);
+    }, 2600);
+  }
+
   const dots = document.querySelectorAll('.hero-dots .dot');
   const heroSubtitle = document.querySelector('.hero-subtitle');
   const heroSlides = [

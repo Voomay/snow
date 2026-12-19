@@ -138,8 +138,26 @@
     </div>
     <div class="hero-wave-wrap" aria-hidden="true">
       <svg class="hero-wave" viewBox="0 0 1440 130" preserveAspectRatio="none">
-        <path d="M0,55 C260,-10 530,108 920,66 C1185,38 1345,10 1440,18 L1440,130 L0,130 Z" fill="#2ec4c9" />
-        <path d="M0,80 C285,20 565,122 955,80 C1210,52 1355,34 1440,40 L1440,130 L0,130 Z" fill="#ffffff" />
+        <defs>
+          <linearGradient id="bubbleWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#95d643" />
+            <stop offset="16%" stop-color="#fde81c" />
+            <stop offset="32%" stop-color="#ffc222" />
+            <stop offset="48%" stop-color="#ee3224" />
+            <stop offset="62%" stop-color="#e91e4f" />
+            <stop offset="76%" stop-color="#933f96" />
+            <stop offset="89%" stop-color="#0ea5e9" />
+            <stop offset="100%" stop-color="#4cc9d3" />
+          </linearGradient>
+        </defs>
+        <path
+          d="M0,55 C260,-10 530,108 920,66 C1185,38 1345,10 1440,18 L1440,130 L0,130 Z"
+          fill="url(#bubbleWaveGrad)"
+        />
+        <path
+          d="M0,80 C285,20 565,122 955,80 C1210,52 1355,34 1440,40 L1440,130 L0,130 Z"
+          fill="#ffffff"
+        />
       </svg>
     </div>
   </section>
